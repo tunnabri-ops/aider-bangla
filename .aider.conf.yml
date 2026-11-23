@@ -1,0 +1,10 @@
+# Aider config — Bangla-first defaults (copy to your project as .aider.conf.yml)
+# Original: https://github.com/Aider-AI/aider (AI pair programming in your terminal)
+# Install (from upstream README): python -m pip install aider-install && aider-install
+# Then run `aider` in your project folder. This config uses the free local
+# Ollama model from ollama-bangla, so no paid API key is needed.
+model: ollama/qwen2.5-coder:7b
+edit-format: diff
+auto-commits: false
+stream: true
+pretty: true
